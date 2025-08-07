@@ -10,12 +10,13 @@
         <module name="03_Spring_Dependency_Inject" />
         <module name="05_Task" />
         <module name="04_fullMode_vs_LightMode" />
-        <module name="O13_Auth_BackEnd" />
+        <module name="Spring_Testing" />
         <module name="07_Spring_Env" />
         <module name="Back_End" />
+        <module name="01_Spring_Core" />
+        <module name="O13_Auth_BackEnd" />
         <module name="05_Configuration" />
         <module name="09_REST_Controllers" />
-        <module name="01_Spring_Core" />
         <module name="06_Runtime_value_Injection" />
         <module name="02_Spring_Bean_Life_Cycle" />
         <module name="08_Spring_web_MVC" />
@@ -26,6 +27,7 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="Back_End" options="-parameters" />
       <module name="O13_Auth_BackEnd" options="-parameters" />
+      <module name="Spring_Testing" options="-parameters" />
     </option>
   </component>
 </project>
